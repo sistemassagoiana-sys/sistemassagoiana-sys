@@ -5,8 +5,6 @@ Perfil oficial do time de T.I. — mantemos os sistemas internos usados no dia a
 ### 🔧 Sobre
 
 - Desenvolvemos e mantemos os sistemas internos da S.A. Goiana
-- Cada sistema resolve um problema específico (ferramentas, voluntários, etc.)
-- Login único entre os sistemas, sem perder a segurança de cada um
 
 ### 🛠️ Tech Stack
 
